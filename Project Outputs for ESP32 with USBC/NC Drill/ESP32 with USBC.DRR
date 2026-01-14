@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: ESP32 with USBC.PcbDoc   12/01/2026  21:32:52
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : L1 to L4
+ASCII RoundHoles File : ESP32 with USBC-RoundHoles.TXT
+ASCII SlotHoles File : ESP32 with USBC-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             81        PTH        8.54inch (216.83mm)
+T2      12mil (0.305mm)                                           Round             84        PTH        9.41inch (239.02mm)
+T3      24mil (0.6mm)                                             Slot              8         PTH        3.35inch (85.12mm)
+T4      25mil (0.635mm)                                           Round             1         PTH        0.00inch (0.00mm)
+T5      28mil (0.711mm)                                           Round             4         PTH        1.15inch (29.21mm)
+T6      42mil (1.067mm)                                           Round             48        PTH        8.50inch (215.90mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              226
+
+Total Processing Time (hh:mm:ss) : 00:00:00

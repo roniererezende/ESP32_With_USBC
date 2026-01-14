@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=CON_ESP_USB_N Pin=CN2-20
+Removed Pin From Net: NetName=CON_ESP_USB_P Pin=CN2-21
+Added Pin To Net: NetName=CON_ESP_USB_P Pin=CN2-20
+Added Pin To Net: NetName=CON_ESP_USB_N Pin=CN2-21

@@ -1,0 +1,4 @@
+Change Component Designator: OldDesignator=ESP NewDesignator=CN4
+Change Component Designator: OldDesignator=UART NewDesignator=CN3
+Change Differential Pair Positive Net Name : Old Net Name=FTDI_USB_N New Net Name=FTDI_USB_P
+Change Differential Pair Negative Net Name : Old Net Name=FTDI_USB_P New Net Name=FTDI_USB_N

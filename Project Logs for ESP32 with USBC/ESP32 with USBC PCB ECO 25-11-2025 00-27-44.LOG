@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=+3V3 Pin=R16-1
+Added Pin To Net: NetName=+5V_VBUS1 Pin=R7-2
+Added Pin To Net: NetName=+3V3 Pin=U3-3

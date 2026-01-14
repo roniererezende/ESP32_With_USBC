@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=GPIO47 Pin=CN2-22
+Removed Pin From Net: NetName=GPIO48 Pin=CN2-23
+Added Pin To Net: NetName=GPIO48 Pin=CN2-22
+Added Pin To Net: NetName=GPIO47 Pin=CN2-23

@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=CON1_USB_P Pin=D1-2
+Removed Pin From Net: NetName=CON2_USB_P Pin=D4-2
+Added Pin To Net: NetName=CON1_USB_N Pin=D1-2
+Added Pin To Net: NetName=CON2_USB_N Pin=D4-2
+Change Net Color : Old Net Color=Navy New Net Color=Default

@@ -1,0 +1,8 @@
+Change Net Name : Old Net Name=FTDI1_USB_N New Net Name=FTDI_USB_N
+Change Net Name : Old Net Name=FTDI1_USB_P New Net Name=FTDI_USB_P
+Change Net Name : Old Net Name=NetC7_2 New Net Name=FTDI_RESET
+Change Net Color : Old Net Color=RGB(191, 0, 0) New Net Color=Default
+Change Net Color : Old Net Color=Navy New Net Color=Default
+Added Differential Pair: Name=FTDI_USB
+Remove Class Member: Failed to remove class member
+Added Member To Class: ClassName=DIFF_90 Member=FTDI_USB

@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=TXD_FTDI Pin=R18-2
+Removed Pin From Net: NetName=RXD_FTDI Pin=R22-2
+Added Pin To Net: NetName=RXD_FTDI Pin=R18-2
+Added Pin To Net: NetName=TXD_FTDI Pin=R22-2

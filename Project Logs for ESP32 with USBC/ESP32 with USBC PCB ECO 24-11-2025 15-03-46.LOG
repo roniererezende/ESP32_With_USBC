@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=+5_VBUS1 Pin=R7-2
+Change Net Name : Old Net Name=+5_VBUS1 New Net Name=+5V_VBUS1
+Change Net Name : Old Net Name=+5_VBUS2 New Net Name=+5V_VBUS2
+Added Pin To Net: NetName=+5_VBUS1 Pin=R7-2
+Added Net: Name=+5_VBUS1
+Added Rule: Name=Schematic Supply Nets_6
+Added Rule: Name=Schematic Supply Nets_7

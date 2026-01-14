@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=CON1_USB_N Pin=D1-2
+Removed Pin From Net: NetName=CON1_USB_P Pin=D2-2
+Removed Pin From Net: NetName=CON1_USB_N Pin=R4-1
+Removed Pin From Net: NetName=CON1_USB_P Pin=R5-1
+Added Pin To Net: NetName=CON1_USB_P Pin=D1-2
+Added Pin To Net: NetName=CON1_USB_N Pin=D2-2
+Added Pin To Net: NetName=CON1_USB_P Pin=R4-1
+Added Pin To Net: NetName=CON1_USB_N Pin=R5-1
+Change Net Name : Old Net Name=FTDI_USB_N New Net Name=FTDI_USB_P
+Change Net Name : Old Net Name=FTDI_USB_P New Net Name=FTDI_USB_N

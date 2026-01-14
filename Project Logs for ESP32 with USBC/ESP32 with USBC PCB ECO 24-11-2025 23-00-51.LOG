@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=GND Pin=CN1-24
+Added Pin To Net: NetName=GND Pin=CN2-24
+Change Net Color : Old Net Color=Red New Net Color=Default
+Change Net Color : Old Net Color=Navy New Net Color=Default
